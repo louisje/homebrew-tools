@@ -1,13 +1,13 @@
 class TunnelClient < Formula
   desc "Fork build of Secure MCP Tunnel client"
   homepage "https://github.com/louisje/tunnel-client"
-  version "0.0.21"
+  version "0.0.23"
   license "Apache-2.0"
 
   on_macos do
     on_intel do
-      url "https://github.com/louisje/tunnel-client/releases/download/v0.0.21/tunnel-client-darwin-amd64.zip"
-      sha256 "19eaaa8f615530afd29e4fdb8d4237bd9a36d03d1145787cefdbec59a157b5cb"
+      url "https://github.com/louisje/tunnel-client/releases/download/v0.0.23/tunnel-client-darwin-amd64.zip"
+      sha256 "5af89eea38f1156235825925894a9371d64da8f1a13c89ada5b601c9dd363d9c"
     end
   end
 
